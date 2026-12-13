@@ -1,3 +1,5 @@
+![balto — project banner](assets/banner.svg)
+
 <div align="center">
 
 # BALTO LAB
@@ -166,3 +168,8 @@ The connection explorer groups explicit session/client/connection/socket identif
 All eight scripts now contain distinct objections, responses, relevant articles, follow-up instructions and optional simulated supervisor recommendations. QA evaluates six visible Agent-utterance rules, exposes exact transcript matches, supports incomplete excerpts, and resets human overrides when the scenario or excerpt changes.
 
 Large-file views are bounded: 500 evidence rows per source window; selected later lines remain reachable, with full filtered CSV/JSON exports. Connection views display at most 50 groups and 100 sequence entries per group; source previews cap at 5,000 characters with an explicit notice. Input limits remain 1 MiB and 10,000 lines. Lines with more than 16 explicit identifier fields remain unassigned rather than being partially grouped.
+
+
+## Preview
+
+![balto live screenshot](assets/screenshots/balto.png)
